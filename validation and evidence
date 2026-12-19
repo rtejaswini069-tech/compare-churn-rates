@@ -1,0 +1,39 @@
+#Validation 1: Churn Rate Comparison by Tenure
+=>Expected Result:
+
+    The analysis should calculate and compare customer churn percentages across different tenure groups to identify whether customer retention varies with the length of the customer relationship.
+
+=>Observed Result:
+
+   The comparison chart displays variations in churn rates across different tenure groups and helps identify which tenure groups have relatively higher and lower churn percentages.
+
+=>Evidence:
+
+Bar chart showing churn rate comparison by tenure groups.
+
+#Validation 2: Churn Rate Comparison by Support Tickets
+=>Expected Result:
+
+   The analysis should compare customer churn percentages based on the number of support tickets raised by customers and identify whether customers raising more support tickets have higher churn rates.
+
+=>Observed Result:
+
+  The comparison chart displays churn rate variations across different support ticket categories and helps identify the relationship between customer support issues and churn.
+
+=>Evidence:
+
+   Bar chart showing churn rate comparison by support tickets
+
+#Validation 3: Churn Rate Comparison Using Heatmap
+
+=>Expected Result:
+
+   The heatmap should visually represent churn rate differences across tenure groups and support ticket categories, helping identify customer segments with higher and lower churn rates.
+
+=>Observed Result:
+
+   The heatmap provides a visual comparison of churn percentages across the selected customer groups using different color intensities.
+
+=>Evidence:
+
+   Heatmap showing churn rate comparison by tenure and support tickets.
